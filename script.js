@@ -1,4 +1,3 @@
-// Quiz Questions
 const questions = [
     {
         question: "When is Christmas celebrated?",
@@ -60,7 +59,6 @@ const questions = [
         answer: 1
     }
 ];
-// Quiz Variables
 
 let currentQuestion = 0;
 
@@ -69,7 +67,6 @@ let score = 0;
 let userAnswers = [];
 
 let selectedAnswer = null;
-// Get HTML elements
 const welcomeScreen = document.getElementById("welcome-screen");
 const quizScreen = document.getElementById("quiz-screen");
 const resultScreen = document.getElementById("result-screen");
@@ -79,14 +76,12 @@ const questionNumber = document.getElementById("question-number");
 const questionText = document.getElementById("question-text");
 const optionsContainer = document.getElementById("options-container");
 const nextBtn = document.getElementById("next-btn");
-// ===== CHRISTMAS BACKGROUND MUSIC =====
 
 const music = document.getElementById("background-music");
 const musicBtn = document.getElementById("music-btn");
 
 music.volume = 0.4;
 
-// Start music after the first user interaction
 async function startMusic() {
     try {
         await music.play();
@@ -100,7 +95,6 @@ function updateMusicIcon() {
     musicBtn.textContent = music.paused ? "🔇" : "🔊";
 }
 
-// Music button
 musicBtn.addEventListener("click", async () => {
     if (music.paused) {
         await startMusic();
@@ -110,10 +104,8 @@ musicBtn.addEventListener("click", async () => {
     }
 });
 
-// Try autoplay
 startMusic();
 
-// Update icon whenever playback changes
 music.addEventListener("play", updateMusicIcon);
 music.addEventListener("pause", updateMusicIcon);
 
@@ -129,7 +121,6 @@ function startQuiz() {
 
     showQuestion();
 }
-// Display the current question
 function showQuestion() {
 
     selectedAnswer = null;
@@ -167,25 +158,23 @@ function showQuestion() {
 }
 startBtn.addEventListener("click", startQuiz);
 
-// Handle answer selection
 function selectAnswer(index, button) {
 
     selectedAnswer = index;
 
     const allButtons = optionsContainer.querySelectorAll(".option-btn");
 
-    // Remove previous selection
+   
     allButtons.forEach(btn => {
         btn.classList.remove("selected");
     });
 
-    // Highlight selected answer
+    
     button.classList.add("selected");
 
-    // Enable next button
+   
     nextBtn.disabled = false;
 }
-// Move to the next question
 function nextQuestion() {
 
     if (selectedAnswer === null) {
@@ -198,7 +187,7 @@ function nextQuestion() {
 
     const allButtons = optionsContainer.querySelectorAll(".option-btn");
 
-    // Check the selected answer
+   
     if (selectedAnswer === correctAnswer) {
 
         score++;
@@ -211,15 +200,15 @@ function nextQuestion() {
 
     }
 
-    // Disable all answer buttons
+   
     allButtons.forEach(button => {
         button.disabled = true;
     });
 
-    // Disable Next button temporarily
+   
     nextBtn.disabled = true;
 
-    // Automatically move to the next question
+ 
     setTimeout(() => {
 
         currentQuestion++;
@@ -240,7 +229,6 @@ function nextQuestion() {
 
 }
 nextBtn.addEventListener("click", nextQuestion);
-// Display final results
 function showResult() {
 
     quizScreen.style.display = "none";
@@ -269,8 +257,6 @@ function showResult() {
         resultMessage.textContent = "🎁 Nice try! Give it another shot!";
 
     }
-
-    // Display answer review
     const reviewContainer = document.getElementById("review-container");
 
     reviewContainer.innerHTML = "";
@@ -300,7 +286,6 @@ function showResult() {
     });
 
 }
-// Restart the quiz
 function restartQuiz() {
 
     currentQuestion = 0;
