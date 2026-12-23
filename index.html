@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chrimstmas Quiz Wonderland</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <body>
+
+    <button id="music-btn" type="button">🔇</button>
+
+    <audio id="background-music" loop preload="auto">
+        <source src="asset/music/christmas.mp3" type="audio/mpeg">
+    </audio>
+
+    <div class="container">
+ <div class="container">
+
+    <div class="container">
+
+    <!-- Welcome Screen -->
+    <div id="welcome-screen">
+        <h1>🎄 Christmas Quiz Wonderland 🎅</h1>
+        <p>Test your Christmas knowledge!</p>
+        <button id="start-btn">Start Quiz</button>
+    </div>
+
+    <!-- Quiz Screen -->
+    <div id="quiz-screen" style="display: none;">
+
+        <h2 id="question-number"></h2>
+        <div class="progress-container">
+         <div id="progress-bar"></div>
+        </div>
+
+        <h3 id="question-text"></h3>
+
+        <div id="options-container"></div>
+
+        <button id="next-btn" disabled>Next Question</button>
+
+    </div>
+
+    <!-- Result Screen -->
+    <div id="result-screen" style="display: none;">
+
+        <h1>🎉 Quiz Completed!</h1>
+
+        <h2 id="final-score"></h2>
+
+        <p id="result-message"></p>
+
+        <h2>📖 Answer Review</h2>
+
+        <div id="review-container"></div>
+
+        <button id="restart-btn">Play Again</button>
+
+        </div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>   
+</body>
+</html>

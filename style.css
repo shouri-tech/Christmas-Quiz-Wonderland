@@ -1,0 +1,387 @@
+/* Import Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+/* Reset default styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Main page styling */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #0b3d2e, #145a32, #0b3d2e);
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: white;
+}
+
+/* Main container */
+.container {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(12px);
+
+    padding: 50px;
+    border-radius: 20px;
+
+    text-align: center;
+    width: 90%;
+    max-width: 550px;
+
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+/* Heading */
+h1 {
+    font-size: 32px;
+    margin-bottom: 20px;
+    color: #ffdf70;
+}
+
+/* Description */
+p {
+    font-size: 16px;
+    margin-bottom: 30px;
+}
+
+/* Start button */
+button {
+    background: #c0392b;
+    color: white;
+
+    border: none;
+    padding: 15px 35px;
+
+    font-size: 16px;
+    font-weight: 600;
+
+    border-radius: 10px;
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+/* Button hover effect */
+button:hover {
+    background: #e74c3c;
+    transform: scale(1.05);
+}
+
+/* Mobile responsiveness */
+@media (max-width: 500px) {
+    h1 {
+        font-size: 24px;
+    }
+
+    .container {
+        padding: 30px 20px;
+    }
+}
+/* Question heading */
+#question-number {
+    color: #ffdf70;
+    margin-bottom: 20px;
+}
+
+/* Question text */
+#question-text {
+    font-size: 20px;
+    margin-bottom: 25px;
+}
+
+/* Answer options */
+#options-container {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+/* Individual answer buttons */
+.option-btn {
+    width: 100%;
+    background: white;
+    color: #145a32;
+    border: 2px solid transparent;
+}
+
+.option-btn:hover {
+    background: #ffdf70;
+}
+
+/* Selected answer */
+.option-btn.selected {
+    background: #ffdf70;
+    border-color: #c0392b;
+}
+
+/* Disabled next button */
+#next-btn:disabled {
+    background: #777;
+    cursor: not-allowed;
+    transform: none;
+}
+/* Progress bar container */
+.progress-container {
+    width: 100%;
+    height: 10px;
+
+    background: rgba(255, 255, 255, 0.2);
+
+    border-radius: 10px;
+    margin-bottom: 25px;
+    overflow: hidden;
+}
+
+/* Progress bar */
+#progress-bar {
+    width: 0%;
+    height: 100%;
+
+    background: #ffdf70;
+
+    border-radius: 10px;
+    transition: width 0.4s ease;
+}
+/* Correct answer */
+.option-btn.correct {
+    background: #27ae60;
+    color: white;
+    border: 2px solid #2ecc71;
+}
+
+/* Incorrect answer */
+.option-btn.incorrect {
+    background: #c0392b;
+    color: white;
+    border: 2px solid #e74c3c;
+}
+
+/* Prevent hover effects after answering */
+.option-btn:disabled {
+    cursor: not-allowed;
+    opacity: 1;
+}
+/* Answer review section */
+#review-container {
+    margin-top: 25px;
+    text-align: left;
+    max-height: 300px;
+    overflow-y: auto;
+}
+
+/* Individual review card */
+.review-item {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+}
+
+/* Review question */
+.review-item h3 {
+    margin-bottom: 12px;
+    font-size: 16px;
+}
+
+/* Correct answer text */
+.correct-text {
+    color: #2ecc71;
+    margin-bottom: 8px;
+}
+
+/* Incorrect answer text */
+.incorrect-text {
+    color: #ff6b6b;
+    margin-bottom: 8px;
+}
+/* ===== CHRISTMAS WONDERLAND THEME ===== */
+
+body {
+    font-family: 'Poppins', sans-serif;
+    min-height: 100vh;
+    background:
+        radial-gradient(circle at 50% 30%, rgba(40, 100, 150, 0.5), transparent 50%),
+        linear-gradient(180deg, #071b3a 0%, #0b3150 55%, #164b55 100%);
+    color: white;
+    overflow-x: hidden;
+}
+
+/* Main website container */
+
+.container {
+    position: relative;
+    width: 90%;
+    max-width: 750px;
+    margin: auto;
+    padding: 45px 35px;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 24px;
+    box-shadow: 0 15px 50px rgba(0, 0, 0, 0.3);
+}
+
+/* ===== WELCOME SCREEN ===== */
+
+#welcome-screen {
+    animation: welcomeAppear 1s ease;
+}
+
+#welcome-screen h1 {
+    font-size: clamp(30px, 5vw, 48px);
+    color: #ffe49a;
+    text-shadow:
+        0 3px 0 #8b4513,
+        0 5px 15px rgba(255, 190, 50, 0.4);
+    margin-bottom: 20px;
+    line-height: 1.3;
+}
+
+#welcome-screen p {
+    font-size: 18px;
+    color: #e5f5ff;
+    margin-bottom: 35px;
+}
+
+/* Start button */
+
+#start-btn {
+    background: linear-gradient(180deg, #ff5148, #bd201e);
+    color: white;
+    padding: 17px 45px;
+    border: 3px solid #ffbd65;
+    border-radius: 50px;
+    font-size: 20px;
+    font-weight: 700;
+    box-shadow: 0 7px 0 #831817,
+                0 10px 25px rgba(255, 60, 40, 0.3);
+    transition: all 0.25s ease;
+}
+
+#start-btn:hover {
+    transform: translateY(-5px) scale(1.05);
+    box-shadow: 0 12px 0 #831817,
+                0 15px 30px rgba(255, 60, 40, 0.4);
+}
+
+#start-btn:active {
+    transform: translateY(3px);
+    box-shadow: 0 3px 0 #831817;
+}
+
+/* Welcome animation */
+
+@keyframes welcomeAppear {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ===== FALLING SNOW ===== */
+
+body {
+    position: relative;
+    overflow-x: hidden;
+}
+
+/* First layer of snow */
+
+body::before {
+    content: "";
+    position: fixed;
+    top: -100%;
+    left: 0;
+    width: 100%;
+    height: 200%;
+    pointer-events: none;
+    z-index: 10;
+
+    background-image:
+        radial-gradient(4px 4px at 40px 60px, white, transparent),
+        radial-gradient(3px 3px at 120px 150px, white, transparent),
+        radial-gradient(5px 5px at 200px 250px, white, transparent),
+        radial-gradient(3px 3px at 280px 100px, white, transparent),
+        radial-gradient(4px 4px at 350px 200px, white, transparent);
+
+    background-size: 400px 400px;
+
+    animation: snowfall 12s linear infinite;
+    opacity: 0.7;
+}
+
+/* Second layer - smaller snowflakes */
+
+body::after {
+    content: "";
+    position: fixed;
+    top: -100%;
+    left: 0;
+    width: 100%;
+    height: 200%;
+    pointer-events: none;
+    z-index: 10;
+
+    background-image:
+        radial-gradient(2px 2px at 80px 100px, white, transparent),
+        radial-gradient(3px 3px at 180px 200px, white, transparent),
+        radial-gradient(2px 2px at 300px 50px, white, transparent);
+
+    background-size: 300px 300px;
+
+    animation: snowfall 18s linear infinite;
+    opacity: 0.5;
+}
+
+/* Snow movement */
+
+@keyframes snowfall {
+    from {
+        transform: translateY(-20%);
+    }
+
+    to {
+        transform: translateY(70%);
+    }
+}
+#music-btn {
+    position: fixed !important;
+    top: 20px;
+    right: 20px;
+
+    width: 48px;
+    height: 48px;
+    min-width: 48px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 0;
+    margin: 0;
+    font-size: 22px;
+    line-height: 1;
+
+    border-radius: 50%;
+    z-index: 99999;
+
+    background: rgba(255, 255, 255, 0.15);
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+
+    cursor: pointer;
+    backdrop-filter: blur(10px);
+}
